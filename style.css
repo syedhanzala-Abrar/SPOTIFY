@@ -37,20 +37,62 @@ nav ul li {
 }   
 
 .container {
-    min-height: 75vh;
+    min-height: 72vh;
+    background-color: black;
+    color: white;
+    font-family: 'varela round',sans-serif;
+    display: flex;
+    width: 70%;
+    margin: 23px auto;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url('shttps://imgs.search.brave.com/oPvaZgkGMNj495uZP34iO3f6L6mErSOagm7dGIdct5k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDg5NzA4/NTUuanBn');
+    
 }
 
 .Bottom {
     position: sticky;
     height: 130px;
     background-color: black;
+    color: white;
     bottom: 0;
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
+    
+}
+.icons{
+    margin-top: 14px;
+}
+.icons i {
+    cursor: pointer;
 }
 
 #myProgressBar {
     width: 80vw;
     
+}
+
+
+.songItem {
+    height: 50px;
+    display: flex;
+    background-color: white;
+    color: black;
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+}
+
+.songItem img {
+    width: 43px;
+    margin: 0 23px;
+    border-radius: 34px;
+}
+
+
+.timestamp {
+    margin: 0 23px;  
 }
