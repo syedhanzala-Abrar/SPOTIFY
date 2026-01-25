@@ -71,7 +71,7 @@ nav ul li {
 
 #myProgressBar {
     width: 80vw;
-    
+    cursor: pointer;
 }
 
 
@@ -105,9 +105,10 @@ nav ul li {
 .songInfo {
     position: absolute;
     left: 10vw;
+     font-family: 'varela round',sans-serif;
 }
 
 .songInfo img {
     opacity: 0;
-    transition: opasity is ease-in;
+    transition: opasity 1s is ease-in;
 }
