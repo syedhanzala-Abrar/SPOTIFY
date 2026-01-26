@@ -51,7 +51,7 @@ nav ul li {
 }
 
 .Bottom {
-    position: sticky;
+    position:sticky;
     height: 130px;
     background-color: black;
     color: white;
@@ -110,5 +110,5 @@ nav ul li {
 
 .songInfo img {
     opacity: 0;
-    transition: opasity 1s is ease-in;
+    transition: opasity 0.4s is ease-in;
 }
